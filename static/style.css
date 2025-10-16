@@ -1,0 +1,20 @@
+body {
+    background: #0b1020; color: #e9f0ff; font-family: Inter, sans-serif;
+    display: flex; justify-content: center; align-items: center; height: 100vh;
+  }
+  .container {
+    width: 90%; max-width: 700px; text-align: center;
+  }
+  textarea {
+    width: 100%; height: 200px; margin-top: 1rem; padding: .8rem;
+    border-radius: 8px; border: none; resize: vertical; font-size: 1rem;
+  }
+  button {
+    margin-top: 1rem; padding: .7rem 1.5rem; border: none;
+    background: #3b5bdb; color: white; border-radius: 8px; cursor: pointer;
+  }
+  .output {
+    margin-top: 1rem; background: #121a35; padding: 1rem;
+    border-radius: 8px; text-align: left;
+  }
+  
